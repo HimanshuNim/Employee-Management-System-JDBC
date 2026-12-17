@@ -13,7 +13,7 @@ public class ConnectionSqlJdbc {
     private static String databaseUrl = "jdbc:mysql://localhost:3306/";
     private static String databaseName = "class_1345";
     private static String databaseUsername = "root";
-    private static String databasePassword = "sa123";
+    private static String databasePassword = "password";
 
     private Connection openConnection() throws SQLException {
 
